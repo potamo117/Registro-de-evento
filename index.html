@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open House - Colegio Malala Ciudad del Carmen</title>
+    <meta name="description"
+        content="Regístrate al Open House del Colegio Malala en Ciudad del Carmen. Descubre nuestro modelo educativo de excelencia.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Sora:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <header class="hero">
+            <a href="https://www.colegiomalala.edu.mx" target="_blank" rel="noopener noreferrer">
+                <img src="https://www.colegiomalala.edu.mx/var/assets/img/media/original/fe26ad45db117c16e1b2c52c8b1c1d25/Logotipo-horizontal-alargado.png"
+                    alt="Colegio Malala Logo" class="logo fade-in-element">
+            </a>
+            <h1 class="fade-in-element">Descubre <span class="highlight">Colegio Malala</span></h1>
+            <p class="fade-in-element delay-1">Un modelo educativo diseñado para el futuro. Acompáñanos a nuestro
+                próximo Open House y transforma la educación de tus hijos.</p>
+        </header>
+
+        <section class="registration-section fade-in-element delay-2">
+            <div class="glass-container">
+                <h2>Registro al Open House</h2>
+                <p>Asegura tu lugar hoy mismo. Cupo limitado.</p>
+                <form id="registrationForm" class="registration-form" novalidate>
+                    <div class="form-group">
+                        <label for="fullName">Nombre del Tutor</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="Ej. Ana Pérez">
+                        <span class="error-msg">Por favor ingresa tu nombre</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required placeholder="ana@ejemplo.com">
+                        <span class="error-msg">Por favor ingresa un correo válido</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="938 123 4567">
+                        <span class="error-msg">Por favor ingresa un número válido</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="grade">Grado de Interés</label>
+                        <select id="grade" name="grade" required>
+                            <option value="" disabled selected>Selecciona un grado</option>
+                            <option value="primer">Primer Grado</option>
+                            <option value="segundo">Segundo Grado</option>
+                            <option value="tercero">Tercer Grado</option>
+                        </select>
+                        <span class="error-msg">Por favor selecciona un grado</span>
+                    </div>
+                    <button type="submit" class="cta-button">
+                        <span class="btn-text">Confirmar Asistencia</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                    <div id="successMessage" class="hidden">
+                        <div class="success-icon">✓</div>
+                        <p>¡Registro completado! Te esperamos en Colegio Malala.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Colegio Malala Ciudad del Carmen. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

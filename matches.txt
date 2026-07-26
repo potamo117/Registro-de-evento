@@ -1,0 +1,2 @@
+/var/assets/img/media/iW=371&iH=83&oX=0&oY=0&cW=371&cH=83/fe26ad45db117c16e1b2c52c8b1c1d25/Logotipo-horizontal-alargado.png
+/var/assets/img/media/original/fe26ad45db117c16e1b2c52c8b1c1d25/Logotipo-horizontal-alargado.png
